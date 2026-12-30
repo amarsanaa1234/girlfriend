@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2026 оноор аялцгаая</title>
+<meta name="claude:search" content="A scroll-driven 3D love story in Mongolian about a couple's year of travel. The viewer scrolls or presses play to fly over a satellite globe with glowing flight paths, visit small 3D diorama worlds, watch photos grow out of each place, answer playful questions and open a letter. Also called a travel map animation, an anniversary gift page or a year in review.">
+<meta name="theme-color" content="#03060f">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500..700&family=Nunito:wght@500..900&family=Yeseva+One&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="load"><div><b>Чемодан бэлдэж байна</b><i><span id="bar"></span></i></div></div>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div id="scrim"></div>
+<div id="labels" aria-hidden="true"></div>
+<div id="photos"></div>
+<div id="caps" aria-live="polite"></div>
+<div id="phone" aria-hidden="true"><div class="scr"><div class="ph-a"></div><div class="ph-b"></div><div class="ph-top"><b id="ctime"></b><span>Видео дуудлага</span></div><div id="chat"></div></div></div>
+<div id="clocks" aria-hidden="true"><div class="her"><b id="tub"></b><span>Улаанбаатар</span></div><div class="him"><b id="tsy"></b><span>Сидней</span></div></div>
+<div id="nights" aria-hidden="true"></div>
+<div id="when"><b></b><span></span></div>
+<div id="tod"><label for="todr">Өдөр</label><input id="todr" type="range" min="0" max="100" aria-label="Өдөр, шөнийн гэрэл"><span>Шөнө</span></div>
+<button id="play" type="button" aria-pressed="false">Тоглуулах</button>
+<nav id="nav" aria-label="Бүлгүүд"></nav>
+<main id="story"></main>
+<dialog id="box"><img alt=""><p></p><button type="button">Хаах</button></dialog>
+<noscript>Энэ хуудсыг үзэхийн тулд JavaScript-ээ асаана уу.</noscript>
+<script src="js/three.min.js"></script>
+<script src="js/config.js"></script>
+<script src="js/earth-data.js"></script>
+<script src="js/lib.js"></script>
+<script src="js/globe.js"></script>
+<script src="js/post.js"></script>
+<script src="js/kit.js"></script>
+<script src="js/dioramas.js"></script>
+<script src="js/story.js"></script>
+</body>
+</html>

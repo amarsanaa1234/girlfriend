@@ -1,0 +1,3 @@
+// Туршиж үзэх жижиг сервер: node server.js -> http://localhost:4826
+const h=require('http'),f=require('fs'),p=require('path'),M={'.html':'text/html;charset=utf-8','.js':'text/javascript;charset=utf-8','.css':'text/css;charset=utf-8','.jpg':'image/jpeg','.jpeg':'image/jpeg','.png':'image/png'};
+h.createServer((q,r)=>{const u=p.normalize(decodeURIComponent(q.url.split('?')[0])),n=p.join(__dirname,u==='\\'||u==='/'?'index.html':u);if(!n.startsWith(__dirname))return r.writeHead(403).end();f.readFile(n,(e,d)=>{if(e)return r.writeHead(404).end();r.writeHead(200,{'content-type':M[p.extname(n).toLowerCase()]||'application/octet-stream','cache-control':'no-store'}).end(d)})}).listen(4826,'127.0.0.1');
